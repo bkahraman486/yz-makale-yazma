@@ -1,0 +1,23 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #F3F6FF;
+  font-family: "Inter", sans-serif;
+}
+
+button {
+  cursor: pointer;
+}
+
+input {
+  font-size: 16px;
+}
+
+html, body, #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: #f7f7ff; /* soft background */
+}

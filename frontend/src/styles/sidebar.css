@@ -1,0 +1,43 @@
+.sidebar-wrapper {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 9999;
+}
+
+.hamburger {
+    font-size: 28px;
+    background: #EE7203;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.sidebar-menu {
+    position: absolute;
+    top: 50px;
+    right: 0;
+    background: white;
+    padding: 10px;
+    width: 200px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.sidebar-menu button {
+    display: block;
+    width: 100%;
+    background: none;
+    border: none;
+    padding: 12px;
+    text-align: left;
+    font-size: 15px;
+    cursor: pointer;
+    color: #333;
+}
+
+.sidebar-menu button:hover {
+    background: #EE7203;
+}

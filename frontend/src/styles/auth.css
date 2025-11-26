@@ -1,0 +1,108 @@
+/* Sayfa tamamını kapla ve ortala */
+.auth-wrapper {
+  width: 100vw;        /* TAM GENİŞLİK */
+  height: 100vh;       /* TAM YÜKSEKLİK */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eef2ff; /* Yumuşak açık mavi arka plan */
+}
+
+/* Kutunun kendisi */
+.auth-box {
+  width: 360px;
+  padding: 32px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  animation: fadeIn 0.4s ease;
+}
+
+/* Logo + Hoş Geldin */
+.auth-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.auth-logo {
+  width: 95px;
+  height: auto;
+  margin-bottom: 8px;
+}
+
+/* Hoş Geldin yazısı */
+.auth-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #5063ff; /* Logo ile uyumlu mavi */
+  margin: 0;
+}
+
+/* Inputlar */
+.auth-input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 10px;
+  background: #f1f1f1;
+  font-size: 15px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.auth-input:focus {
+  background: #e8ebff;
+  box-shadow: 0 0 0 2px #5063ff50;
+}
+
+/* Giriş Yap butonu */
+.auth-btn {
+  width: 100%;
+  padding: 12px;
+  background: #5063ff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.auth-btn:hover {
+  background: #3c4dd9;
+}
+
+/* Kayıt Ol linki */
+.switch-text {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #333;
+}
+
+.switch-text span {
+  color: #ff3ea5;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.switch-text span:hover {
+  text-decoration: underline;
+}
+
+/* Fade-in animasyonu */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+

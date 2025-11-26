@@ -1,0 +1,94 @@
+.rightbar {
+  width: 320px;
+  background: #EE7203
+  padding: 16px;
+  border-left: 1px solid #e0d0ff;
+}
+
+.rightbar-inner {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Butonlar */
+.rightbar-newchat-btn,
+.rightbar-search-btn {
+  width: 100%;
+  padding: 10px 0;
+  border-radius: 999px;
+  border: none;
+  font-size: 14px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.rightbar-newchat-btn {
+  background: linear-gradient(135deg, #4f63ff, #ff3ea5);
+  color: #fff;
+}
+
+.rightbar-search-btn {
+  background: #ffffff;
+  color: #4f63ff;
+  border: 1px solid #d0c0ff;
+}
+
+/* Başlıklar */
+.rightbar-title {
+  margin: 10px 0 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Sohbet listesi */
+.rightbar-list {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.rightbar-conv-item {
+  padding: 8px 8px;
+  border-radius: 10px;
+  background: #ffffffaa;
+  margin-bottom: 6px;
+  cursor: pointer;
+}
+
+.rightbar-conv-item:hover {
+  background: #ffffff;
+}
+
+.rightbar-conv-title {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.rightbar-conv-preview {
+  font-size: 12px;
+  color: #555;
+}
+
+/* Yükleme kutusu */
+.upload-box {
+  background: #ffffffaa;
+  border-radius: 12px;
+  padding: 10px;
+  margin-top: 8px;
+}
+
+.upload-text {
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.upload-btn {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #4f63ff;
+  color: white;
+  font-size: 13px;
+  cursor: pointer;
+}

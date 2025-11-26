@@ -1,0 +1,165 @@
+/* ============================
+   🔒 ADMIN PANELİ İZOLE ET
+   ============================ */
+
+/* Admin paneli sadece kendi alanında çalışır */
+.admin-wrapper {
+    all: initial;
+    font-family: "Inter", sans-serif;
+    display: block;
+}
+
+/* Admin içindeki tüm elemanları geri yükle */
+.admin-wrapper * {
+    all: unset;
+    box-sizing: border-box;
+    display: revert;
+    font-family: "Inter", sans-serif;
+}
+
+
+/* ============================
+   ⭐ ADMIN PANELİ TASARIMI
+   ============================ */
+
+.admin-page {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    background: #f4f4f4;
+    font-family: "Inter", sans-serif;
+}
+
+/* Sol panel */
+.admin-left {
+    width: 300px;
+    background: #ffffff;
+    padding: 20px;
+    border-right: 1px solid #ddd;
+    overflow-y: auto;
+}
+
+.admin-title {
+    margin-bottom: 20px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.admin-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.admin-list-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    background: #f6f6f6;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.admin-list-item:hover {
+    background: #e6e6e6;
+}
+
+.admin-list-item.active {
+    background: #d6eaff;
+    border: 1px solid #006fb9;
+}
+
+.admin-user-photo {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #006fb9;
+}
+
+.admin-date {
+    font-size: 12px;
+    color: #666;
+}
+
+/* Sağ panel */
+.admin-right {
+    flex: 1;
+    padding: 30px;
+    overflow-y: auto;
+}
+
+.admin-empty-detail {
+    text-align: center;
+    margin-top: 120px;
+    color: #555;
+    font-size: 20px;
+}
+
+.admin-article-box {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.article-title {
+    margin-bottom: 20px;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.article-content-box {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 10px;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.admin-article-content {
+    line-height: 1.6;
+    color: #333;
+    font-size: 16px;
+}
+
+.admin-buttons {
+    margin-top: 20px;
+    display: flex;
+    gap: 12px;
+}
+
+.admin-btn {
+    padding: 10px 18px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    color: white;
+    transition: 0.2s;
+    font-size: 14px;
+}
+
+.admin-btn.like {
+    background: #ff4d4d;
+}
+
+.admin-btn.publish {
+    background: #006fb9;
+}
+
+.admin-btn.message {
+    background: #8a5cd7;
+}
+
+.back-btn {
+    margin-top: 20px;
+    background: #333;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+}

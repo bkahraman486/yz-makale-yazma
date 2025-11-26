@@ -1,0 +1,122 @@
+/* ============================================================
+   PROFİL SAYFASI GENEL ALAN
+   ============================================================ */
+.profile-page {
+    width: 100%;
+    height: 100vh;
+    background: #F8F5EF;
+    font-family: "Inter", sans-serif;
+
+    /* Scroll çubuğu */
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 5px;   /* Daha yukarıdan başlasın */
+}
+
+/* ============================================================
+   PROFİL KARTI (ORTADAKİ BEYAZ KUTU)
+   ============================================================ */
+.profile-card {
+    width: 420px;
+    background: white;
+    padding: 20px;      /* Daha kompakt görünüm */
+    border-radius: 18px;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.15);
+}
+
+.profile-card h2 {
+    margin-bottom: 15px;  /* Daha sıkı başlık alanı */
+    text-align: center;
+}
+
+/* ============================================================
+   PROFİL FOTOĞRAF BÖLÜMÜ
+   ============================================================ */
+.photo-section {
+    text-align: center;
+    margin-bottom: 10px;  /* 20 → 10 */
+    margin-top: -50px;    /* ⭐ Fotoğraf yukarı çekildi */
+}
+
+.profile-photo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%; /* Yuvarlak fotoğraf */
+    object-fit: cover;
+    border: 3px solid #006FB9; /* Mavi çerçeve */
+}
+
+.upload-btn {
+    display: block;
+    margin-top: 10px;
+    background: #006FB9; /* Mavi buton */
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer;
+}
+
+/* ============================================================
+   FORM ALANLARI (Ad, e-mail, şifre vb.)
+   ============================================================ */
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    font-size: 15px;
+    color: #333;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 40px;
+    border: 1px solid #ccc;
+}
+
+/* ============================================================
+   MAKALE SAYISI GÖRÜNTÜLEME
+   ============================================================ */
+.article-info {
+    margin: 15px 0;
+    color: #333;
+    text-align: center;
+}
+
+/* ============================================================
+   BUTONLAR (Kaydet, geri dön, çıkış)
+   ============================================================ */
+.save-btn,
+.back-btn,
+.logout-btn {
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+/* Kaydet */
+.save-btn {
+    background: #006FB9;
+    color: white;
+}
+
+/* Sohbete geri dön */
+.back-btn {
+    background: #006FB9;
+}
+
+/* Çıkış yap */
+.logout-btn {
+    background: #ff4d4d;
+    color: white;
+}
